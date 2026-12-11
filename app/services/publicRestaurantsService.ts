@@ -2,13 +2,12 @@ import type { BaseApiResponse } from "@/types/globalTypes";
 import type { PublicRestaurantListItem } from "@/types/dataType/publicMenuType";
 
 export const usePublicRestaurantsService = () => {
-  const config = useRuntimeConfig();
-  const apiBase = () => config.public.apiBase;
-
-  async function fetchRestaurants() {
-    const res = await $fetch<
-      Promise<BaseApiResponse<PublicRestaurantListItem[]>>
-    >(`${apiBase()}/public/restaurants`);
+  async function fetchRestaurants(): Promise<
+    BaseApiResponse<PublicRestaurantListItem[]>
+  > {
+    const res = await $fetch<BaseApiResponse<PublicRestaurantListItem[]>>(
+      "/api/public/restaurants",
+    );
 
     return res;
   }
