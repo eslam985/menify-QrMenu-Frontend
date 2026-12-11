@@ -37,9 +37,6 @@ export default defineNuxtConfig({
     "/subscription-inactive": { ssr: false },
     "/auth/login": { ssr: false },
     "/auth/register": { ssr: false },
-    "/api/**": {
-      proxy: "https://menify-qr-menu-backend.vercel.app/api/**",
-    },
   },
 
   css: ["~/assets/css/main.css"],

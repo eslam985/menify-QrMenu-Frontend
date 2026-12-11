@@ -1,16 +1,14 @@
 // server/__sitemap__/urls.ts
 import type { BaseApiResponse } from "~/types/globalTypes";
 import type { PublicRestaurantListItem } from "~/types/dataType/publicMenuType";
+import { getBackendApiBase } from "~~/server/utils/backendApi";
 
 export default defineSitemapEventHandler(async () => {
   try {
-    const config = useRuntimeConfig();
-    const apiBase = config.public.apiBase.startsWith("http")
-      ? config.public.apiBase
-      : "https://menify-qr-menu-backend.vercel.app/api";
+    const backendBase = getBackendApiBase();
 
     const response = await $fetch<BaseApiResponse<PublicRestaurantListItem[]>>(
-      `${apiBase}/public/restaurants`,
+      `${backendBase}/public/restaurants`,
     );
 
     if (!response?.success || !Array.isArray(response.data)) {
