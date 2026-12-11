@@ -1,0 +1,19 @@
+{
+  "name": "tabloz",
+  "main": ".output/server/index.mjs",
+  "compatibility_date": "2026-12-11",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".output/public",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "NUXT_PUBLIC_SITE_NAME": "Tabloz",
+    "NUXT_PUBLIC_SITE_URL": "https://tabloz.eslam-dev.workers.dev",
+    "NUXT_PUBLIC_SUPPORT_EMAIL": "support.tabloz@gmail.com",
+    "NUXT_PUBLIC_SUPPORT_TELEGRAM": "+201013080898",
+    "NUXT_PUBLIC_SUPPORT_FACEBOOK": "https://www.facebook.com/eslamsayed3151998",
+    "NUXT_PUBLIC_SUPPORT_WHATSAPP": "201013080898",
+    "NUXT_PUBLIC_API_BASE": "https://menify-qr-menu-backend.vercel.app/api"
+  }
+}
