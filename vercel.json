@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://tabloz.eslam-dev.workers.dev/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "destination": "https://tabloz.eslam-dev.workers.dev/:path*",
       "permanent": true
