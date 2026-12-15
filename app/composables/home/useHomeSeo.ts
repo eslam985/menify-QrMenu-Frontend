@@ -17,16 +17,16 @@ export const useHomeSeo = () => {
     url: siteUrl,
   };
 
+
   // 1. التحقق من ملكية الموقع في Google Search Console
   useHead({
     meta: [
       {
         name: "google-site-verification",
-        content: "rYTEb-Ob4kJMCp7tqf-aoMBDK9BpigLTl4n2T_h6WK8",
+        content: "AVJy9ZQYSSJHETqFaEIzyYSHPuw0zvMrzusoS9NGS0Y",
       },
     ],
   });
-
   // 2. وسوم الميتا ومشاركة الروابط في شبكات التواصل الاجتماعي
   useSeoMeta({
     title: site.title,
