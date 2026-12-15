@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://tabloz.eslam-dev.workers.dev/:path*",
+      "permanent": true
+    }
+  ]
+}
